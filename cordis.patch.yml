@@ -1,0 +1,4 @@
+# Bundle patch: inserts the Host plugin that registers the bundled hmi-design skill.
+- insert:
+    - id: tia-portal-hmi
+      name: 'dsh-tia-portal-hmi'
