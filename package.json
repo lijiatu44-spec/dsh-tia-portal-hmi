@@ -1,0 +1,49 @@
+{
+  "name": "dsh-tia-portal-hmi",
+  "version": "1.0.0",
+  "description": "TIA Portal / WinCC Unified HMI design skill (hmi-design) for pharmaceutical water systems",
+  "author": "lijiatu44-spec",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lijiatu44-spec/dsh-tia-portal-hmi.git"
+  },
+  "homepage": "https://github.com/lijiatu44-spec/dsh-tia-portal-hmi#readme",
+  "bugs": {
+    "url": "https://github.com/lijiatu44-spec/dsh-tia-portal-hmi/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-180.png",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "tia-portal",
+    "wincc-unified",
+    "hmi",
+    "skill",
+    "isa-101"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
