@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "博图 HMI 设计",
+    "description": "把 TIA Portal V21 / WinCC Unified 的 HMI 设计技能 hmi-design 加入技能目录：ISA-101 浅色流程图、储罐→管路→阀门分层、布局编辑器精确坐标，以及 RO/EDI 制药水系统的规则与审查清单。仅含设计规则与参考文档，不直接操作 TIA 工程或 PLCSIM。在「插件」页启停；在会话中提出 HMI 设计、修改或审查任务即可触发。"
+  }
+}
