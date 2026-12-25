@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TIA Portal HMI design",
+    "description": "Adds the hmi-design skill for TIA Portal V21 / WinCC Unified HMI work on pharmaceutical water systems: ISA-101 light process flows, tank → pipe → valve layering, exact layout-editor coordinates, and RO/EDI rules and review checks. It only provides design guidance and reference documents; it does not operate TIA projects or PLCSIM. Turn it on or off on the Plugins page; ask for HMI design, change, or review work to trigger it."
+  }
+}
